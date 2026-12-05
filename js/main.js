@@ -1,3 +1,4 @@
+import './form.js';
 import { generatePhotos } from './data.js';
 import { renderPictures } from './pictures.js';
 
