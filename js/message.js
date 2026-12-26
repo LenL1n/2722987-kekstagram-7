@@ -31,6 +31,8 @@ const showMessage = (template, buttonClass) => {
     document.removeEventListener('keydown', onDocumentKeydown, true);
   }
 
+  messageElement.style.zIndex = '100';
+
   closeButton.addEventListener('click', closeMessage);
   messageElement.addEventListener('click', onOverlayClick);
   document.addEventListener('keydown', onDocumentKeydown, true);

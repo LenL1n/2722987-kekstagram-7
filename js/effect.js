@@ -97,7 +97,8 @@ const onEffectsListChange = (evt) => {
 };
 
 const onSliderUpdate = () => {
-  const sliderValue = sliderElement.noUiSlider.get();
+  const sliderValue = Number(sliderElement.noUiSlider.get());
+  effectLevelInput.value = sliderValue;
   if (isDefault()) {
     previewImage.style.filter = '';
     effectLevelInput.value = '';
